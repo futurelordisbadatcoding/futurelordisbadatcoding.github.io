@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HyperiumOS — Minimal Monochrome Debian Desktop</title>
+  <meta name="description" content="HyperiumOS is a minimal, monochrome Debian-based Linux desktop OS featuring GNOME 51, Hero Hub telemetry, Snap Assist tiling, native System Updater, Calamares offline installer, and WinEngine." />
+  <link rel="icon" type="image/png" href="assets/hyperiumos-icon-256.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <img src="assets/hyperiumos-icon-256.png" alt="HyperiumOS" class="brand-icon" />
+        <span class="brand-name">HyperiumOS</span>
+        <span class="pill-tag">v1.0.0</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#download">Download</a>
+        <a href="#usb-burner">USB Burner</a>
+        <a href="#updates">Updates</a>
+        <a href="#install">Install Guide</a>
+        <a href="#download" class="btn btn-sm btn-primary">Get HyperiumOS</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">Debian Testing · GNOME 51 · x86_64 / amd64</div>
+          <h1>Minimal. Monochrome.<br />Built to stay out of your way.</h1>
+          <p class="lead">
+            HyperiumOS pairs Debian's rock-solid package foundation with an OLED-first monochrome
+            GNOME 51 desktop, top-bar Hero Hub telemetry, Snap Assist window splitting,
+            built-in Software Updates inside Settings, an offline Calamares installer, and WinEngine + Steam.
+          </p>
+          <div class="hero-actions">
+            <a href="#download" class="btn btn-primary">Download Installer ISO (5.47 GB)</a>
+            <a href="#usb-burner" class="btn btn-secondary">Download USB Burner</a>
+          </div>
+          <div class="hero-meta">
+            <span><strong>Edition:</strong> Offline Calamares Installer</span>
+            <span><strong>Version:</strong> 1.0.0</span>
+            <span><strong>SHA-256:</strong> <code>a461040b…76cb7</code></span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="frame-window">
+            <div class="frame-bar">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              <span class="frame-title">hyperiumos — 1.0.0-amd64</span>
+            </div>
+            <img src="assets/hyperiumos-dark.png" alt="HyperiumOS Desktop Preview" class="hero-img" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="specs-strip">
+      <div class="container specs-grid">
+        <div class="spec-item">
+          <span class="spec-k">Desktop</span>
+          <span class="spec-v">GNOME 51 Monochrome</span>
+        </div>
+        <div class="spec-item">
+          <span class="spec-k">Typography</span>
+          <span class="spec-v">Inter + JetBrains Mono</span>
+        </div>
+        <div class="spec-item">
+          <span class="spec-k">File Systems</span>
+          <span class="spec-v">Btrfs (Snapper) / ext4</span>
+        </div>
+        <div class="spec-item">
+          <span class="spec-k">Windows / Games</span>
+          <span class="spec-v">Wine WoW64 + Flatpak Steam</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Designed around focus and reliability</h2>
+          <p>Everything ships pre-configured cleanly out of the box without visual noise or bloatware.</p>
+        </div>
+        <div class="cards-grid three">
+          <article class="card">
+            <div class="card-kicker">01 / DESKTOP</div>
+            <h3>OLED Monochrome GNOME</h3>
+            <p>Pure `#080808` / `#ffffff` GNOME Shell & GTK4 dark identity, auto-hiding Dash to Dock, GRUB2 & Plymouth boot splash, and crisp default lockscreen profile handling.</p>
+          </article>
+          <article class="card">
+            <div class="card-kicker">02 / TELEMETRY</div>
+            <h3>Hero Hub & Sysmon</h3>
+            <p>Unified top-bar hub displaying live clock, calendar, CPU, RAM, swap, disk, battery, top processes, and update insights right in your panel.</p>
+          </article>
+          <article class="card">
+            <div class="card-kicker">03 / WORKFLOW</div>
+            <h3>Snap Assist Tiling</h3>
+            <p>Integrated Tiling Assistant brings modern monochrome snap previews and automatic companion window selection when splitting via `Super+Left/Right` or edge drag.</p>
+          </article>
+          <article class="card">
+            <div class="card-kicker">04 / UPDATES & KERNEL HOOKS</div>
+            <h3>Native Settings Updater</h3>
+            <p>Open <strong>Settings → System → Software Updates</strong> anytime. Backed by core boot/periodic sync timers, `/etc/kernel/postinst.d` hooks, Btrfs Snapper snapshots, and System Guard.</p>
+          </article>
+          <article class="card">
+            <div class="card-kicker">05 / INSTALLER</div>
+            <h3>Calamares Offline Install</h3>
+            <p>Full graphical dark-themed disk installer with offline multi-locale support, CJK input methods, automatic `ext4` or `Btrfs` partitioning, and zero-trace target cleanup.</p>
+          </article>
+          <article class="card">
+            <div class="card-kicker">06 / COMPATIBILITY</div>
+            <h3>WinEngine & Gaming</h3>
+            <p>Run `.exe` and `.msi` Windows applications directly via the Debian Wine WoW64 runtime alongside preloaded Flatpak Steam and full GPU/firmware support.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="download" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Download HyperiumOS &amp; USB Burner</h2>
+          <p>Public GitHub Release CDN mirrors — verified by SHA-256 and accessible worldwide 24/7.</p>
+        </div>
+
+        <div class="download-grid">
+          <article class="download-card">
+            <div class="dl-header">
+              <div>
+                <div class="card-kicker">OPERATING SYSTEM IMAGE</div>
+                <h3>HyperiumOS 1.0.0 Installer ISO</h3>
+              </div>
+              <span class="badge">amd64 · 5.47 GB</span>
+            </div>
+            <p class="dl-desc">
+              Boots directly into the offline Calamares disk installer with GNOME 51, Settings Software Updates, kernel/initramfs System Guard, Snap Assist, WinEngine, and Steam.
+            </p>
+
+            <div class="code-panel">
+              <div class="code-top">
+                <span>1-Line Automatic Download, Verify &amp; Reassemble (Linux / macOS)</span>
+                <button class="copy-btn" data-copy="curl -fsSL https://futurelordisbadatcoding.github.io/download-hyperiumos.sh | bash">Copy</button>
+              </div>
+              <pre><code>curl -fsSL https://futurelordisbadatcoding.github.io/download-hyperiumos.sh | bash</code></pre>
+            </div>
+
+            <div class="parts-note">
+              Direct browser download (split under GitHub Releases' 2 GiB per-file limit — 3 parts + checksum):
+            </div>
+            <div class="dl-buttons">
+              <a class="btn btn-primary" href="https://github.com/futurelordisbadatcoding/futurelordisbadatcoding.github.io/releases/download/v1.0.0/HyperiumOS-1.0.0-installer-amd64.iso.part00">Part 00 (1.89 GB)</a>
+              <a class="btn btn-primary" href="https://github.com/futurelordisbadatcoding/futurelordisbadatcoding.github.io/releases/download/v1.0.0/HyperiumOS-1.0.0-installer-amd64.iso.part01">Part 01 (1.89 GB)</a>
+              <a class="btn btn-primary" href="https://github.com/futurelordisbadatcoding/futurelordisbadatcoding.github.io/releases/download/v1.0.0/HyperiumOS-1.0.0-installer-amd64.iso.part02">Part 02 (1.69 GB)</a>
+              <a class="btn btn-secondary" href="https://github.com/futurelordisbadatcoding/futurelordisbadatcoding.github.io/releases/download/v1.0.0/HyperiumOS-1.0.0-installer-amd64.iso.sha256">SHA-256</a>
+            </div>
+
+            <details class="details-box">
+              <summary>Manual reassemble commands after downloading the 3 parts</summary>
+              <p><strong>Linux / macOS:</strong></p>
+              <pre><code>cat HyperiumOS-1.0.0-installer-amd64.iso.part* &gt; HyperiumOS-1.0.0-installer-amd64.iso
+sha256sum -c HyperiumOS-1.0.0-installer-amd64.iso.sha256</code></pre>
+              <p><strong>Windows (Command Prompt):</strong></p>
+              <pre><code>copy /b HyperiumOS-1.0.0-installer-amd64.iso.part00+HyperiumOS-1.0.0-installer-amd64.iso.part01+HyperiumOS-1.0.0-installer-amd64.iso.part02 HyperiumOS-1.0.0-installer-amd64.iso
+certutil -hashfile HyperiumOS-1.0.0-installer-amd64.iso SHA256</code></pre>
+            </details>
+
+            <div class="checksum-line">
+              <span>Expected SHA-256:</span>
+              <code>a461040bd5e004f001cf12ab2d024f10b10244a08ac457fa2113d49667b76cb7</code>
+            </div>
+          </article>
+
+          <article id="usb-burner" class="download-card">
+            <div class="dl-header">
+              <div>
+                <div class="card-kicker">FLASHING UTILITY</div>
+                <h3>HyperiumOS USB Burner</h3>
+              </div>
+              <span class="badge">v1.0.0 · GTK4 + CLI</span>
+            </div>
+            <p class="dl-desc">
+              Monochrome GTK4 desktop app and interactive CLI tool built specifically to flash HyperiumOS ISOs safely — filters out internal system disks, verifies `.sha256` before writing, shows live MB/s + ETA, and validates every byte with `cmp`.
+            </p>
+
+            <div class="dl-buttons">
+              <a class="btn btn-primary" href="https://github.com/futurelordisbadatcoding/futurelordisbadatcoding.github.io/releases/download/v1.0.0/HyperiumOS-USB-Burner-1.0.0.tar.gz">Download .tar.gz</a>
+              <a class="btn btn-secondary" href="https://github.com/futurelordisbadatcoding/futurelordisbadatcoding.github.io/releases/download/v1.0.0/HyperiumOS-USB-Burner-1.0.0.zip">Download .zip</a>
+            </div>
+
+            <div class="code-panel">
+              <div class="code-top">
+                <span>Install &amp; Run on Debian / Ubuntu / HyperiumOS</span>
+                <button class="copy-btn" data-copy="sudo apt update &amp;&amp; sudo apt install -y python3 python3-gi gir1.2-gtk-4.0 coreutils util-linux diffutils pkexec &amp;&amp; tar -xzf HyperiumOS-USB-Burner-1.0.0.tar.gz &amp;&amp; cd HyperiumOS-USB-Burner-1.0.0 &amp;&amp; ./install.sh">Copy</button>
+              </div>
+              <pre><code>sudo apt update &amp;&amp; sudo apt install -y python3 python3-gi gir1.2-gtk-4.0 coreutils util-linux diffutils pkexec
+tar -xzf HyperiumOS-USB-Burner-1.0.0.tar.gz
+cd HyperiumOS-USB-Burner-1.0.0
+./install.sh</code></pre>
+            </div>
+
+            <div class="code-panel">
+              <div class="code-top">
+                <span>Flash the HyperiumOS ISO</span>
+                <button class="copy-btn" data-copy="hyperiumos-usb-burner ~/HyperiumOS-Download/HyperiumOS-1.0.0-installer-amd64.iso">Copy</button>
+              </div>
+              <pre><code>hyperiumos-usb-burner ~/HyperiumOS-Download/HyperiumOS-1.0.0-installer-amd64.iso</code></pre>
+            </div>
+
+            <div class="parts-note">
+              Uninstall cleanly anytime with <code>./install.sh --uninstall</code>. Requires Linux with GTK4 / `dd` / `lsblk` / `cmp`.
+            </div>
+          </article>
+        </div>
+
+        <div class="release-footer-link">
+          <a href="https://github.com/futurelordisbadatcoding/futurelordisbadatcoding.github.io/releases/tag/v1.0.0">View full v1.0.0 release assets &amp; checksums on GitHub →</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="updates" class="section">
+      <div class="container">
+        <div class="update-banner">
+          <div>
+            <div class="card-kicker">SIGNED APT REPOSITORY · 24/7 ONLINE</div>
+            <h3>Already running HyperiumOS?</h3>
+            <p>Connect existing installs to the signed GitHub Pages update repository in one command, then manage updates directly in <strong>Settings → System → Software Updates</strong>.</p>
+          </div>
+          <div class="code-panel compact">
+            <div class="code-top">
+              <span>Connect &amp; Upgrade Existing Installs</span>
+              <button class="copy-btn" data-copy="curl -fsSL https://futurelordisbadatcoding.github.io/HyperiumOS-Updates/connect.sh | sudo bash">Copy</button>
+            </div>
+            <pre><code>curl -fsSL https://futurelordisbadatcoding.github.io/HyperiumOS-Updates/connect.sh | sudo bash</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="install" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Quick Installation Walkthrough</h2>
+          <p>Four steps from download to a clean offline desktop setup.</p>
+        </div>
+        <div class="cards-grid four">
+          <div class="step-card">
+            <div class="step-num">01</div>
+            <h4>Download &amp; Verify</h4>
+            <p>Run the 1-line downloader or fetch all 3 parts and verify the SHA-256 hash matches cleanly.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">02</div>
+            <h4>Flash USB Stick</h4>
+            <p>Open <strong>HyperiumOS USB Burner</strong>, select your USB drive (≥ 8 GB), and let read-back compare verify the stick.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">03</div>
+            <h4>Boot &amp; Install Offline</h4>
+            <p>Boot via UEFI or BIOS, choose language, disk layout (<code>Btrfs</code> or <code>ext4</code>, ≥ 25 GiB), and create your user.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">04</div>
+            <h4>Customize &amp; Update</h4>
+            <p>Add extra keyboard layouts under <strong>Settings → Keyboard</strong> and pull updates anytime via <strong>Settings → System → Software Updates</strong>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/hyperiumos-icon-256.png" alt="HyperiumOS" class="brand-icon sm" />
+        <span>HyperiumOS · MIT License</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/futurelordisbadatcoding/futurelordisbadatcoding.github.io/releases/tag/v1.0.0">Release v1.0.0</a>
+        <a href="https://futurelordisbadatcoding.github.io/HyperiumOS-Updates/">Update Repo</a>
+        <a href="download-hyperiumos.sh">download-hyperiumos.sh</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
